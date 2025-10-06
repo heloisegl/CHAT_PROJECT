@@ -58,7 +58,7 @@ sequenceDiagram
     S->>LM: log("Cliente desconectado")
 ```
 
-![alt text](deepseek_mermaid_20251006_ce97ff.png)
+![alt text](diagrama.png)
 
 ## 🔧 Implementação Técnica
 
