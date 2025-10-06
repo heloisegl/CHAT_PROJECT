@@ -1,0 +1,10 @@
+# Arquivos e pastas gerados pela compilação
+/bin
+/build
+
+# Configurações de editores de código
+/.vscode/
+
+# Arquivos temporários ou de sistema
+*.o
+*.d
